@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.6 on win32)" generated="2025-08-13T13:28:48.831483" rpa="false" schemaversion="5">
+<suite id="s1" name="buscaGoogle" source="C:\Users\Duda\Desktop\RPAaula\buscaGoogle.robot">
+<test id="s1-t1" name="Pesquisar Robot Framework" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-13T13:28:49.225982" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com'.</msg>
+<arg>https://www.google.com</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-13T13:28:49.225596" elapsed="2.133475"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-13T13:28:51.360597" level="INFO">Typing text 'Robot Framework' into text field 'name=q'.</msg>
+<arg>name=q</arg>
+<arg>Robot Framework</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-13T13:28:51.359718" elapsed="0.189577"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-08-13T13:28:51.550568" level="INFO">Sending key(s) ('ENTER',) to name=q element.</msg>
+<msg time="2025-08-13T13:28:51.949292" level="INFO">Pressing special key ENTER to element.</msg>
+<msg time="2025-08-13T13:28:51.949447" level="INFO">Releasing special key ENTER.</msg>
+<arg>name=q</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-08-13T13:28:51.549803" elapsed="0.415363"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-13T13:28:53.967250" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-13T13:28:51.966039" elapsed="2.001440"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-13T13:28:54.073367" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-13T13:28:53.968106" elapsed="0.105515"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-13T13:28:54.074255" elapsed="2.171637"/>
+</kw>
+<status status="PASS" start="2025-08-13T13:28:49.223712" elapsed="7.022934"/>
+</test>
+<status status="PASS" start="2025-08-13T13:28:48.833312" elapsed="7.414746"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="buscaGoogle" id="s1" pass="1" fail="0" skip="0">buscaGoogle</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
